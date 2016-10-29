@@ -19,7 +19,13 @@ Anywhere.
 You have to put it on, turn on the switches.
 
 ### Inputs
-
+- 50-pound lift magnets
+- wire
+- rocker switches
+- 9 volt batteries
 
 ### Outputs
+- main part of the shoe
+- 2 bottom parts
+- strap
 
