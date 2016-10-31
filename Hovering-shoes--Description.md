@@ -1,5 +1,5 @@
 Let me describe what I've done so far in terms of process and providing documentation and pictures. 
-  We start our tangible project from drawing a hunch with all associations, connections, feelings, images etc. So, my first and central word on a map was "FEAR" (fear of not finding and creating myself as a person who enjoys his job and life). https://www.dropbox.com/home/MTEC%202250/images/1.jpg   
+  We start our tangible project from drawing a hunch with all associations, connections, feelings, images etc. So, my first and central word on a map was "FEAR" (fear of not finding and creating myself as a person who enjoys his job and life). [[https://github.com/Mitelija/Tangible-Product/blob/master/1.jpg]]   
   Then we had to make categories such as forms, materials, scale, affects, verbs, motivations, ideal audience, context/location. https://www.dropbox.com/home/MTEC%202250/images/1(2).jpg 
   Next step was using different color sharpies circle what jumps out at me, make connections and links. https://www.dropbox.com/home/MTEC%202250/images/2.jpg 
   After it, we've created "mind mapping" where drew central image of a hunch and additional levels of thoughts. Also we put 4 supporting believes and 4 opposite ones. https://www.dropbox.com/home/MTEC%202250/images/3.jpg 
