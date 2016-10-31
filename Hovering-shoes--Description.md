@@ -7,8 +7,7 @@ Let me describe what I've done so far in terms of process and providing document
   Next step was Crystallization, where we asked all possible questions about the future product, in my case - Hovering Shoes. Answers on these questions you can find here in the "Hovering shoes- Introduction" section. 
   So, once I decided what I want to create I started gather information about how to make it work. I found out the process of making hover board. There are actually 2 ways of making it: using magnets or air breathing jet engine. Comparing these two methods I realized that the second choice is very expensive. That's why I stuck with magnets. https://www.dropbox.com/home/MTEC%202250/images/4(2).jpg 
 I've drawn a rough sketch of my shoe with all necessary dimensions. https://www.dropbox.com/home/MTEC%202250/images/5.jpg Then built the physical prototype of the shoe using card board. https://www.dropbox.com/home/MTEC%202250/images/6.jpg Next step was to recreate the model on a computer in 123Design program. https://www.dropbox.com/home/MTEC%202250/images/7.png https://www.dropbox.com/home/MTEC%202250/images/8.png https://www.dropbox.com/home/MTEC%202250/images/9.png After that part was done I sent it to the 3D-printer and what I've got so far. https://www.dropbox.com/home/MTEC%202250/images/10.jpg https://www.dropbox.com/home/MTEC%202250/images/11.jpg  https://www.dropbox.com/home/MTEC%202250/images/12.jpg   
-
-
+  The last step was to create schematic of my shoe. To build "Hovering shoes" you have to have: 50 pound lift magnets (4), 2 switches, wires, 9 V batteries (2). Since I'm creating one single shoe you have to divide all elements by 2. Here is screenshots of schematic that I've done through the circuits.io:  
 https://www.dropbox.com/home/MTEC%202250/images/13.png
 https://www.dropbox.com/home/MTEC%202250/images/14.png
 https://www.dropbox.com/home/MTEC%202250/images/15.png
