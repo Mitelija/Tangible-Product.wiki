@@ -7,3 +7,4 @@ And this is what I've build
 [[https://github.com/Mitelija/Tangible-Product/blob/master/1447.JPG]]
 [[https://github.com/Mitelija/Tangible-Product/blob/master/1459.JPG]]
 * 2. This is the 3D model file
+[[https://github.com/Mitelija/Tangible-Product/blob/master/Hovering_Shoes.123dx]]
