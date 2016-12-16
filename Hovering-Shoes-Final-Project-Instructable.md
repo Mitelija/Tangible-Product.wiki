@@ -6,7 +6,7 @@ Materials that you need are:
 
 2) Here is the 3D model file
 [[https://github.com/Mitelija/Tangible-Product/blob/master/Hovering_Shoes.123dx]]
-When I printed my model through 3D Printer, I've got these pieces 
+When I printed my model through 3D Printer, I've got these pieces: the main part with a hole inside, and two bottom parts. The thinner piece is separating the mechanism from the actual bottom (thick piece) to avoid any heat reaction. 
 [[https://github.com/Mitelija/Tangible-Product/blob/master/1459.JPG]]
 
 3) This is the tech schematic, which I borrowed from the forementioned resource 
