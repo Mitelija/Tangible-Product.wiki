@@ -3,7 +3,7 @@ Hello! Let me teach you how I made my project step-by-step, what problems and fl
 [[https://github.com/Mitelija/Tangible-Product/blob/master/098.png]] 
 
 And this is what I've build 
-[[https://github.com/Mitelija/Tangible-Product/blob/master/1422.jpg]]
-[[https://github.com/Mitelija/Tangible-Product/blob/master/1447.jpg]]
-[[https://github.com/Mitelija/Tangible-Product/blob/master/1459.jpg]]
+[[https://github.com/Mitelija/Tangible-Product/blob/master/1422.JPG]]
+[[https://github.com/Mitelija/Tangible-Product/blob/master/1447.JPG]]
+[[https://github.com/Mitelija/Tangible-Product/blob/master/1459.JPG]]
 * 2. This is the 3D model file
