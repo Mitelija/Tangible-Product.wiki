@@ -2,12 +2,16 @@ Hello! Let me teach you how I made my project step-by-step, what problems and fl
 * 1. Here are the materials that you need 
 [[https://github.com/Mitelija/Tangible-Product/blob/master/098.png]] 
 
-And this is what I've build 
+* 2. Here is the 3D model file
+[[https://github.com/Mitelija/Tangible-Product/blob/master/Hovering_Shoes.123dx]]
+
+* 3. This is the tech schematic, which I looked up from the following resource https://create.arduino.cc/projecthub/chanhj/magnetic-levitation-8c3ad0?ref=search&ref_id=electromagnets&offset=1
+
+[[https://github.com/Mitelija/Tangible-Product/blob/master/3_1.jpg]]
+
+* 4. And this is what I've build 
 [[https://github.com/Mitelija/Tangible-Product/blob/master/1422.JPG]]
 [[https://github.com/Mitelija/Tangible-Product/blob/master/1447.JPG]]
 [[https://github.com/Mitelija/Tangible-Product/blob/master/1459.JPG]]
-* 2. This is the 3D model file
-[[https://github.com/Mitelija/Tangible-Product/blob/master/Hovering_Shoes.123dx]]
-* 3. Here is tech schematic, which I looked up from the following resource https://create.arduino.cc/projecthub/chanhj/magnetic-levitation-8c3ad0?ref=search&ref_id=electromagnets&offset=1
 
-[[https://github.com/Mitelija/Tangible-Product/blob/master/3_1.jpg]]
+* 5. 
