@@ -1,4 +1,4 @@
-Hello! Let me teach you how I made my project step-by-step, what problems and flaws I encountered, and what progress I achieved.
+Hello! Let me show you how I made my project step-by-step, what problems and flaws I encountered, and what progress I achieved.
 
 1) Materials that you need are:
 [[https://github.com/Mitelija/Tangible-Product/blob/master/098.png]] 
