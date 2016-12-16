@@ -19,3 +19,6 @@ The MOSFET is controlled by PWP on pin 10. The output of Hall Effect Sensor is r
 
 5) Here is the .ino code
 [[https://github.com/Mitelija/Tangible-Product/blob/master/Final_Project_Magnet_Levitation.ino]]
+Conclusion: 
+Goal was to create magnetic field and make my shoe hover. 
+Result: I faced with the problem of feeding the number to a PID equation. Ended up with sticking the magnet to hall effect sensor but not hovering.
