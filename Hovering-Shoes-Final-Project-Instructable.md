@@ -9,7 +9,7 @@ Materials that you need are:
 When I printed my model through 3D Printer, I've got these pieces: the main part with a hole inside, and two bottom parts. The thinner piece is separating the mechanism from the actual bottom (thick piece) to avoid any heat reaction. 
 [[https://github.com/Mitelija/Tangible-Product/blob/master/1459.JPG]]
 
-3) This is the tech schematic, which I borrowed from the forementioned resource 
+3) This is the tech schematic, which I borrowed from the fore mentioned resource. 
 The MOSFET is controlled by PWP on pin 10. The output of Hall Effect Sensor is read by A0 pin.
 [[https://github.com/Mitelija/Tangible-Product/blob/master/3_1.jpg]]
 
